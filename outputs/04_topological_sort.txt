@@ -1,0 +1,4 @@
+TOPOLOGICAL SORT (KAHN'S ALGORITHM)
+Edges: A->C, B->C, C->D, B->E
+Ordering: A B C E D
+All precedence constraints satisfied.

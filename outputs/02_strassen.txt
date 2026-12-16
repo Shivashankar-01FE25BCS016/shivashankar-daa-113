@@ -1,0 +1,11 @@
+STRASSEN MATRIX MULTIPLICATION
+Matrix A:
+1 2
+3 4
+Matrix B:
+5 6
+7 8
+Result A x B:
+19 22 
+43 50 
+Expected result verified: 19 22 / 43 50

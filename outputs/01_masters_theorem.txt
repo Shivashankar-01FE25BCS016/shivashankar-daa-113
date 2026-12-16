@@ -1,0 +1,5 @@
+MASTER THEOREM CASE ANALYSER
+Recurrence: T(n) = aT(n/b) + Theta(n^k)
+Enter a, b and k: Critical exponent p = log_b(a) = 1.000
+Case 2: f(n) matches the critical term. T(n) = Theta(n^1.000 log n).
+Note: Case 3 requires checking the regularity condition.

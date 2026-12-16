@@ -1,0 +1,8 @@
+SKIP LIST DEMONSTRATION
+Level 4: 3 9 
+Level 3: 3 9 
+Level 2: 3 9 
+Level 1: 3 6 7 9 12 
+Level 0: 3 6 7 9 12 19 
+Search 9: FOUND
+Search 15: NOT FOUND

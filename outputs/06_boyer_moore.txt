@@ -1,0 +1,5 @@
+BOYER-MOORE BAD-CHARACTER DEMO
+Text: HERE IS A SIMPLE EXAMPLE
+Pattern: EXAMPLE
+Pattern found at index: 17
+Character comparisons: 15

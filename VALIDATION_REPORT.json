@@ -1,0 +1,11 @@
+{
+  "23 navigable sections": true,
+  "6 dedicated lab pages": true,
+  "6 open-ended project parts": true,
+  "6 embedded execution images": true,
+  "no fake Ubuntu labels": true,
+  "Trie prefix ca returns alphabetical results": true,
+  "Trie inserts new word": true,
+  "Trie rejects duplicate": true,
+  "Trie live results update after insertion": true
+}

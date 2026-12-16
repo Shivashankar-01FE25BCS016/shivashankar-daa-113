@@ -1,0 +1,5 @@
+SUBSET GENERATION USING BACKTRACKING
+Input set: {A, B, C}
+Generated subsets (include/exclude recursion):
+{} {C} {B} {B,C} {A} {A,C} {A,B} {A,B,C} 
+Total subsets: 8
